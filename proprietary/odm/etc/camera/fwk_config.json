@@ -1,0 +1,307 @@
+{
+    "default": {
+        "orms_need_observe_third_package_list": [
+            "com.tencent.mm",
+            "com.tencent.mobileqq",
+            "com.ss.android.ugc.aweme",
+            "com.smile.gifmaker",
+            "com.meitu.meiyancamera",
+            "com.gorgeous.lite",
+            "com.mt.mtxx.mtxx",
+            "com.kwai.m2u",
+            "com.campmobile.snowcamera",
+            "com.lemon.faceu",
+            "com.kwai.videoeditor",
+            "com.lemon.lv"
+        ],
+        "orms_need_observe_third_activity_list": [
+            "com.tencent.mm.plugin.voip.ui.VideoActivity",
+            "com.tencent.av.ui.AVActivity"
+        ],
+        "need_observe_third_activity_list": [
+            "com.ss.android.ugc.aweme.shortvideo.ui.VideoRecordNewActivity",
+            "com.yxcorp.gifshow.camera.record.CameraActivity",
+            "com.meitu.myxj.selfie.merge.activity.SelfieCameraActivity",
+            "com.light.beauty.mainpage.MainActivity",
+            "com.mt.mtxx.camera.view.CameraActivity",
+            "com.kwai.m2u.main.CameraActivity",
+            "com.linecorp.b612.android.activity.ActivityCamera",
+            "com.lemon.faceu.business.mainpage.MainActivity",
+            "com.kwai.videoeditor.activity.StartCreateActivity",
+            "com.vega.recorder.LvRecordActivity"
+        ],
+        "need_observe_oplus_float_window_show_package": [
+            "com.tencent.mm",
+            "com.tencent.mobileqq"
+        ],
+        "forbit_3rd_app_reconfigure": [
+            "com.twitter.android",
+            "com.yandex.browser",
+            "com.google.android.apps.tachyon"
+        ],
+        "feature_resolution_enable": true,
+        "feature_enable_ux": true,
+        "feature_resolution_SM4350": true,
+        "feature_explorer_enable": true,
+        "skipSizeListForCtsVerifier": [
+            3840,
+            2160,
+            2400,
+            1080,
+            2304,
+            1040,
+            1920,
+            1080,
+            1920,
+            1440,
+            1560,
+            720,
+            1600,
+            1200,
+            1600,
+            800,
+            1440,
+            1080,
+            1440,
+            1088
+        ],
+        "limitSizeListForCts": [
+            4624,
+            3468,
+            4160,
+            3120,
+            4096,
+            3072,
+            4000,
+            3000,
+            3000,
+            3000,
+            3264,
+            2448,
+            2880,
+            2160,
+            2592,
+            1944,
+            3280,
+            2464,
+            2560,
+            1440,
+            2328,
+            1748,
+            2304,
+            1728,
+            2160,
+            1080,
+            1920,
+            1080,
+            1600,
+            1200,
+            1680,
+            720,
+            1440,
+            1080,
+            1280,
+            960,
+            1280,
+            720,
+            1080,
+            1080,
+            640,
+            640,
+            720,
+            480,
+            640,
+            480,
+            352,
+            288,
+            320,
+            240,
+            176,
+            144,
+            0,
+            0
+        ],
+        "limitThumbnailSizeListForCts": [
+            0,
+            0,
+            176,
+            144,
+            213,
+            160,
+            240,
+            144,
+            256,
+            144,
+            240,
+            160,
+            256,
+            154,
+            246,
+            184,
+            250,
+            188,
+            352,
+            160,
+            240,
+            240,
+            400,
+            180,
+            320,
+            240,
+            375,
+            282
+        ],
+        "limitSizeListForEngCam": [
+            2400,
+            1080,
+            2304,
+            1040
+        ],
+        "app_disable_fb_activity": [
+            "com.tencent.mm.plugin.recordvideo.activity.MMRecordUI"
+        ]
+    },
+    "com.google.android.apps.messaging" : {
+        "feature_resolution_enable": false,
+        "maxWidthFilterForNotAddSizeAPI1": 1280,
+        "maxHeightFilterForNotAddSizeAPI1": 1280
+    },
+    "com.android.cts.verifier": {
+        "isSkipSensorFusion": true,
+        "adjust_exposure_time_parameter":true,
+        "maxWidthFilterForNotAddSizeAPI1": 1920,
+        "maxHeightFilterForNotAddSizeAPI1": 1080,
+        "skipSizeListForCtsVerifier": [
+            3840,
+            2160,
+            2400,
+            1080,
+			2304,
+			1040,
+			1920,
+			1080,
+            1920,
+            1440,
+			1560,
+			720,
+			1600,
+			1200,
+			1600,
+			800,
+			1440,
+			1080,
+			1440,
+			1088
+        ],
+        "MinExposureTime":100000 ,
+        "MaxExposureTime":244840905
+    },
+    "com.whatsapp": {
+        "setJsonPackageNameFeature" :true,
+        "feature_resolution_enable": true,
+        "feature_resolution_SM4350": false,
+        "forceLimitSurfaceRatio4By3": false,
+        "forceLimitSurfaceRatio16By9": true,
+        "maxWidthFilterForNotAddSizeAPI1": 1920,
+        "maxHeightFilterForNotAddSizeAPI1": 1080,
+        "maxPreviewWidthForAPI2cameraId0": 1280,
+        "maxPreviewHeightForAPI2cameraId0": 720,
+        "maxPreviewWidthForAPI2cameraId1": 1280,
+        "maxPreviewHeightForAPI2cameraId1": 720,
+        "app_disable_fb_activity": [
+            "com.whatsapp.camera.CameraActivity",
+            "com.whatsapp.camera.ui.CameraActivity",
+            "com.whatsapp.HomeActivity",
+            "com.whatsapp.qrcode.contactqr.ContactQrActivity",
+            "com.whatsapp.statuscomposer.ConsolidatedStatusComposerActivity",
+            "com.whatsapp.status.composer.ConsolidatedStatusComposerActivity"
+        ],
+        "app_enable_fb_activity": [
+            ""
+        ]
+    },
+    "com.microsoft.teams": {
+        "app_enable_fb_activity": [
+            "com.microsoft.skype.teams.views.activities.PreJoinActivity",
+            "com.microsoft.skype.teams.views.activities.InCallActivity"
+        ],
+        "app_disable_fb_activity": [
+            "com.microsoft.office.lens.lenscommon.ui.LensActivity"
+        ]
+    },
+    "autotest.oppo.com.simulatedlivebroadcast": {
+        "feature_resolution_enable": true,
+        "previewSizeForAPI1Width": 1920,
+        "previewSizeForAPI1Height": 1080
+    },
+    "com.adobe.lrmobile": {
+        "limitPreviewLrmobileapp": true,
+        "use4By3AspectRatioOnly": true
+    },
+    "com.cyberlink.youperfect" :  {
+        "maxWidthFilterForNotAddSizeAPI1": 1280,
+        "maxHeightFilterForNotAddSizeAPI1": 1280
+    },
+    "android.camera.cts":{
+        "isSkipfusion":false
+    },
+    "com.tencent.mm": {
+        "maxWidthFilterForNotAddSizeAPI1": 1920,
+        "maxHeightFilterForNotAddSizeAPI1": 1080,
+        "app_disable_fb_evict": true,
+        "supportExplorerCameraMask": 3,
+        "resolutionFilterForNotAddSizeAPI1": [
+            "4608x3456",
+            "4160x3120",
+            "4160x2340",
+            "4096x2160",
+            "2688x1512",
+            "2592x1944",
+            "2592x1940",
+            "2592x1458",
+            "2592x1232",
+            "2592x1196",
+            "2592x1920",
+            "2412x1080",
+            "2304x1728",
+            "1920x1440",
+            "1600x1200",
+            "1520x720",
+            "1206x540"
+        ],
+        "app_disable_fb_thirdparty_activity": [
+            "com.tencent.mm.plugin.appbrand.ui.AppBrandUI00",
+            "com.tencent.mm.plugin.appbrand.ui.AppBrandUI01",
+            "com.tencent.mm.plugin.appbrand.ui.AppBrandUI02",
+            "com.tencent.mm.plugin.appbrand.ui.AppBrandUI03",
+            "com.tencent.mm.plugin.appbrand.ui.AppBrandUI04",
+            "com.tencent.mm.plugin.flash.FaceFlashUI",
+            "com.tencent.mm.plugin.flash.action.FaceFlashActionUI"
+        ],
+        "app_disable_fb_activity": [
+            "com.tencent.mm.plugin.recordvideo.activity.MMRecordUI"
+        ]
+    },
+    "com.tencent.zebra": {
+            "resolutionFilterForNotAddSizeAPI1": [
+            "4000x3000"
+        ]
+    },
+    "com.twitter.android": {
+        "previewSizeForAPI1Width": 1920,
+        "previewSizeForAPI1Height": 1080
+    },
+    "com.mapsoft.studyonline_android": {
+        "feature_resolution_enable": true,
+        "maxWidthFilterForNotAddSizeAPI1": 1520,
+        "maxHeightFilterForNotAddSizeAPI1": 720
+    },
+    "com.pinterest" :  {
+        "maxWidthFilterForNotAddSizeAPI1": 1520,
+        "maxHeightFilterForNotAddSizeAPI1": 720
+    },
+    "vStudio.Android.Camera360": {
+        "maxWidthFilterForNotAddSizeAPI1": 1600,
+        "maxHeightFilterForNotAddSizeAPI1": 720
+    }
+}

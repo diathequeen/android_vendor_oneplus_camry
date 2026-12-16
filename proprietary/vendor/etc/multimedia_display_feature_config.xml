@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<filter-conf>
+    <version>20240604</version>
+    <toggle>1</toggle>
+    <features>
+        <feature name="hecate" enable="1"/>
+        <feature name="BindCore" enable="1">
+            <!-- big core index, start from 0 -->
+            <bigcore_id>4</bigcore_id>
+            <bigcore_id>5</bigcore_id>
+            <bigcore_id>6</bigcore_id>
+            <bigcore_id>7</bigcore_id>
+        </feature>
+        <feature name="OplusDisplayTraceSettings" enable="1">
+            <!-- set oplusDisplayTrace maxsize default 10000 -->
+            <!-- <size>10000</size> -->
+        </feature>
+        <feature enable="1" name="OplusFingerPrint">
+            <nits>2.09090 3.13635 5.22724 7.31814 10.45448 13.59083 17.77262 21.95442 27.18166 33.45435 39.72704 47.04518 55.40877 64.81781 73.18139 83.63588 94.09036 104.54485 120.22657 135.90830 156.81727 182.95348 209.08970 261.36212 313.63454 386.81594 449.54284 480.90630 522.72424 627.26909 731.81393 836.35878</nits>
+            <alpha>0.924959 0.91065 0.892315 0.879375 0.860111 0.845391 0.82629 0.811638 0.793418 0.773414 0.754931 0.737759 0.716934 0.697986 0.681711 0.663603 0.649132 0.634709 0.611107 0.587973 0.560274 0.524762 0.495849 0.444616 0.405283 0.349808 0.308484 0.289633 0.265084 0.198119 0.136031 0.08249</alpha>
+        </feature>
+        <feature name="OplusDEE" enable="1">
+            <application name="com.coloros.video">
+                <scene type="Application">
+                    <action>
+                        <mode>SVI</mode>
+                    </action>
+                </scene>
+            </application>
+            <application name="com.oplus.camera">
+                <scene type="Application">
+                    <action>
+                        <mode>SVI</mode>
+                    </action>
+                </scene>
+            </application>
+            <application name="com.coloros.gallery3d">
+                <scene type="Application">
+                    <action>
+                        <mode>SVI</mode>
+                    </action>
+                </scene>
+            </application>
+        </feature>
+    </features>
+</filter-conf>

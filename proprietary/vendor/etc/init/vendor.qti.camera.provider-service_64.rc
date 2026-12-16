@@ -1,0 +1,30 @@
+on fs
+    chown cameraserver cameraserver /proc/cam_kern_fb
+
+on property:sys.boot_completed=1
+    setprop camera.disable_zsl_mode true
+    # Add a cpuset for the camera daemon
+    # We want all cores for camera
+    mkdir /dev/cpuset/camera-daemon
+    write /dev/cpuset/camera-daemon/cpus 0-7
+    write /dev/cpuset/camera-daemon/mems 0
+    chown cameraserver cameraserver /dev/cpuset/camera-daemon
+    chown cameraserver cameraserver /dev/cpuset/camera-daemon/tasks
+    chmod 0660 /dev/cpuset/camera-daemon/tasks
+    chown cameraserver cameraserver /proc/cam_kern_fb
+
+service vendor.camera-provider /vendor/bin/hw/vendor.qti.camera.provider-service_64
+    override
+    interface aidl android.hardware.camera.provider.ICameraProvider/vendor_qti/0
+    interface vendor.qti.hardware.camera.postproc@1.0::IPostProcService camerapostprocservice
+    class hal
+    user cameraserver
+    group audio camera input drmrpc oem_2907
+    ioprio rt 4
+    #ifdef OPLUS_FEATURE_CAMERA_COMMON
+    #capabilities SYS_NICE
+    capabilities SYS_NICE IPC_LOCK
+    #endif
+    task_profiles CameraServiceCapacity CameraServicePerformance ProcessCapacityHigh
+
+   

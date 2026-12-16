@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<FIRMWARE>
+		<File name="MT128GAXAU2U22" manufacturer="MICRON" target_version="0107"></File>
+		<File name="KLUEG4R1DE-B0F1" manufacturer="SAMSUNG" target_version="0100"></File>
+		<File name="HN8T062EHKX039" manufacturer="SKhynix" target_version="A003"></File>
+		<File name="HN8T162EHKX041" manufacturer="SKhynix" target_version="A003"></File>
+		<File name="HN8T25DEHKX077" manufacturer="SKhynix" target_version="A003"></File>
+</FIRMWARE>
