@@ -10,7 +10,7 @@ $(call add-radio-file-sha1-checked,radio/abl.img,0f20a8620187ec88a89e702000efbc0
 $(call add-radio-file-sha1-checked,radio/bluetooth.img,82637cc671daee4c837f0e10911cf2b1dace0b82)
 $(call add-radio-file-sha1-checked,radio/devcfg.img,96e6ae3545da464e38d3b70b952a95ed5c7d25f2)
 $(call add-radio-file-sha1-checked,radio/dsp.img,d55d2fa6a265f3d7df35715c98ad0e63b5568335)
-$(call add-radio-file-sha1-checked,radio/engineering_cdt.img,5a3c6c306b914b5381ef73b7ba20881698ffa703)
+$(call add-radio-file-sha1-checked,radio/engineering_cdt.img,ab1ce11dc05411e17ce3c335ad448c801e5374f1)
 $(call add-radio-file-sha1-checked,radio/featenabler.img,1863d73066980042a0102d1df3b8f240f0c851cd)
 $(call add-radio-file-sha1-checked,radio/hyp.img,b03da3ca61e61a1edddc02e5543c7c6aa43ac418)
 $(call add-radio-file-sha1-checked,radio/imagefv.img,446761f04bb5142e7e1ac03366b2d5e46363c949)
